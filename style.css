@@ -1,0 +1,5 @@
+html { background: white; color: black; font-family: "Times New Roman", Times, serif; }
+body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; overflow-wrap: anywhere; }
+pre, code, kbd, samp { font-family: inherit; }
+pre { white-space: pre-wrap; }
+img, video { max-width: 100%; height: auto; }
